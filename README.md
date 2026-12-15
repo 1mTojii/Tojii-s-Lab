@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Tojii's Lab - isolated home lab, attack, defend and write up" />
+  <img src="assets/banner.svg" width="100%" alt="Tojii's Lab, isolated home lab, attack, defend and write up" />
 </p>
 
 <p align="center">
