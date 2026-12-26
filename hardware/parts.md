@@ -4,10 +4,10 @@ Everything I'm buying to turn the PC into a lab, and where each part stands. Mos
 
 | Part | Why | Status |
 |---|---|---|
-| Cat6 patch cables, 5 pack | Wiring the lab up | Ordered |
-| Intel I226 2.5G network card | Gives the lab its own port, so lab traffic never mixes with my home network | Ordered |
-| EDUP AX1672 USB WiFi adapter (MT7921AU) | Monitor mode and packet injection from Kali, for WiFi attacks on my own network | Ordered |
-| 500 GB M.2 NVMe SSD | The PC came without a drive, so this is where Proxmox and all the VMs go | Still need to buy |
+| Cat6 patch cables, 5 pack | Wiring the lab up | Got it |
+| Intel I226 2.5G network card | Gives the lab its own port, so lab traffic never mixes with my home network | Got it |
+| EDUP AX1672 USB WiFi adapter (MT7921AU) | Monitor mode and packet injection from Kali, for WiFi attacks on my own network | Got it |
+| 500 GB M.2 NVMe SSD | The PC came without a drive, so this is where Proxmox and all the VMs go | Saving up for it |
 | Managed switch | VLANs and port mirroring on real hardware | Picking one |
 
 ## The switch thing
