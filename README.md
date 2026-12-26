@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-planning-0a0a12?style=for-the-badge&labelColor=00f0ff&color=0a0a12" alt="Status: planning" />
+  <img src="https://img.shields.io/badge/status-building-0a0a12?style=for-the-badge&labelColor=00f0ff&color=0a0a12" alt="Status: building" />
 </p>
 
 A home lab for practising security hands-on, built at home and written up here as it grows.
 
 > [!NOTE]
-> **Status: planning.** Nothing is built yet, so there's nothing to run in this repo for now. I'd rather list it honestly as work in progress than pretend it exists.
+> **Status: building.** I got the hardware! The PC is here and most of the parts are ordered, but the lab isn't running yet because it still needs an SSD. Nothing to run in this repo for now, I'd rather be honest about that than pretend it exists.
 
 ## `> cat plan.txt`
 
@@ -17,6 +17,14 @@ A home lab for practising security hands-on, built at home and written up here a
 - **Machines to attack and defend:** deliberately vulnerable targets, plus Linux and Windows machines to monitor
 - **Logging and detection**, so I can see what my own attacks look like from the blue team side
 - **A test range for my own tools:** run [RedTeam-tools](https://github.com/1mTojii/RedTeam-tools) against the lab and check what [BlueTeam-tools](https://github.com/1mTojii/BlueTeam-tools) actually catches
+
+## `> ls ./hardware ./docs`
+
+| File | What's in it |
+|---|---|
+| [hardware/specs.md](hardware/specs.md) | The PC the lab runs on and what it will run |
+| [hardware/parts.md](hardware/parts.md) | Parts I'm buying and where each one stands |
+| [docs/network-plan.md](docs/network-plan.md) | How the lab network is split up and watched |
 
 ## `> ls ./coming`
 
@@ -28,7 +36,8 @@ A home lab for practising security hands-on, built at home and written up here a
 
 ## `> roadmap`
 
-- [ ] Pick the hardware and hypervisor
+- [x] Pick the hardware and hypervisor (a desktop running Proxmox)
+- [ ] Get the last parts in, mainly the SSD and a managed switch
 - [ ] Split the lab off into its own network
 - [ ] First vulnerable target and first monitored machine
 - [ ] Central logging
